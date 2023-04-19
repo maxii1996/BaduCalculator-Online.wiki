@@ -40,3 +40,6 @@ Están en mi GitHub.
 
 
 Y finalmente en 2023... Me cansé, y decidí empezar de nuevo, pero esta vez a diferencia de usar .net usaré JS y GitGub para hacer que el programa sea online y evitar volver a perder el código y que este programa sea compatible en todos los dispositivos y no haya problemas de compatibilidades, o demás.
+
+
+![GOTO](https://user-images.githubusercontent.com/18560836/233149322-90a1cb1e-e214-4420-b316-287b09fe57dc.png)
