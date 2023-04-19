@@ -20,13 +20,15 @@ Comenzó como un proyecto sencillo de uso personal, pero se extendió lo suficie
 
 _Finales del 2021:_
 A partir de este momento, se ha perdido el código fuente del programa, así que hubo que empezar de cero, así que se
-creado el "BaduCalculator NEO":
+desarrolló el "**BaduCalculator NEO**":
 
 ![5](https://user-images.githubusercontent.com/18560836/233136327-b975e834-231b-48d8-baef-6be009e5f7d0.png)
 
-Luego de un formateo de PC y no backup online del codigo fuente, se ha perdido nuevamente el código del BCNEO.
+Tristemente, luego de un formateo de PC y no backup online del codigo fuente, se ha perdido nuevamente el código del BCNEO...
 
-En finales del 2022 se ha comenzado el proyecto de BaduCalculator Ultimate, pero por motivos desconocidos, el código fuente programa dejó de funcionar impidiendo así que se pueda seguir desarrollando el programa. Una pena porque tenía muchas ventajas frente a su anterior versión.:
+
+
+En 2022 se ha comenzado el proyecto de BaduCalculator Ultimate, pero por motivos desconocidos, el código fuente programa dejó de funcionar impidiendo así que se pueda seguir desarrollando el programa. Una pena porque tenía muchas ventajas frente a su anterior versión.:
 
 ![6](https://user-images.githubusercontent.com/18560836/233136328-e61af67a-2978-45d8-9c30-e40dde6af097.png)
 
