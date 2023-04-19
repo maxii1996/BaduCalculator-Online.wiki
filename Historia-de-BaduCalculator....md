@@ -43,3 +43,15 @@ Y finalmente en 2023... Me cansé, y decidí empezar de nuevo, pero esta vez a d
 
 
 ![GOTO](https://user-images.githubusercontent.com/18560836/233149322-90a1cb1e-e214-4420-b316-287b09fe57dc.png)
+
+
+
+### Descargar antiguas versiones del programa (Solo compatible con Windows):
+
+***
+**BaduCalculator™ NEO**
+[BaduCalculator™ NEO.zip](https://github.com/maxii1996/BaduCalculator-Online/files/11276292/BaduCalculator.NEO.zip)
+
+***
+**BaduCalculator™ ULTIMATE**
+[BaduCalculatorUltimate.zip](https://github.com/maxii1996/BaduCalculator-Online/files/11276303/BaduCalculatorUltimate.zip)
